@@ -12,7 +12,10 @@ Install dependencies:
 ```bash
 pip install -r requirements.txt
 
+
 Use a video file :
 python footfall_counter_yolo_deepsort.py --source video.mp4 --output output.mp4
+
+
 ----video.mp4 collect a video source from youtube or you can use pexel site for getting video
 ---- result.mp4 collect the result part, it show the IN, OUT 
