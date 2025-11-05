@@ -19,3 +19,5 @@ python footfall_counter_yolo_deepsort.py --source video.mp4 --output output.mp4
 
 ----video.mp4 collect a video source from youtube or you can use pexel site for getting video
 ---- result.mp4 collect the result part, it show the IN, OUT 
+
+NOTE: My video file size is more then 25MB so I;m unable to upload that video
